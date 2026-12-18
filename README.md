@@ -14,7 +14,7 @@ python experiment.py
 python -m unittest discover -s tests
 ```
 
-The command prints JSON containing train/test sample counts, mean absolute error (MAE) for both models, and the ridge model's R². Lower MAE is better.
+The command prints JSON containing train/test sample counts, mean absolute error (MAE) for both models, and the ridge model's R². Lower MAE is better. The test suite also confirms that the experiment is deterministic and beats the baseline on MAE.
 
 ## Method
 
