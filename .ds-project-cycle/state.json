@@ -1,0 +1,27 @@
+{
+  "project_number": 1,
+  "project_name": "Diabetes Progression Regression Lab",
+  "duration_days": 5,
+  "current_day": 3,
+  "status": "active",
+  "today": {
+    "completed": [
+      "Added five-fold cross-validation R² mean and standard deviation",
+      "Compared Ridge regression with a mean baseline",
+      "Updated tests and README"
+    ],
+    "checks": [
+      "python3 -m unittest discover -s tests",
+      "python3 experiment.py",
+      "git diff --check"
+    ]
+  },
+  "tomorrow": {
+    "tasks": [
+      "Create a small Streamlit interface for predictions and model metrics",
+      "Add an app smoke test or documented public-path check",
+      "Update requirements and README with web-app instructions"
+    ]
+  },
+  "history": []
+}
