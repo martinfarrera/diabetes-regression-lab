@@ -2,26 +2,38 @@
   "project_number": 1,
   "project_name": "Diabetes Progression Regression Lab",
   "duration_days": 5,
-  "current_day": 3,
-  "status": "active",
+  "current_day": 5,
+  "status": "complete",
   "today": {
     "completed": [
-      "Added five-fold cross-validation R² mean and standard deviation",
-      "Compared Ridge regression with a mean baseline",
-      "Updated tests and README"
+      "Added a reusable five-fold out-of-fold error report for Ridge and the mean baseline",
+      "Summarized absolute and signed error by observed progression quartile across 442 samples",
+      "Documented the report and verified its public CLI with a regression test",
+      "Built an educational Streamlit dashboard with metric selection, summary cards, quartile chart, and method notes",
+      "Verified the dashboard source, Python compilation, and local HTTP entrypoint"
     ],
     "checks": [
       "python3 -m unittest discover -s tests",
       "python3 experiment.py",
-      "git diff --check"
+      "python3 error_analysis.py",
+      "git diff --check",
+      "python3 -m unittest discover -s tests",
+      "PYENV_VERSION=lewagon streamlit run app.py --server.headless true --server.port 8501",
+      "curl http://127.0.0.1:8501/ (HTTP entrypoint OK)"
     ]
   },
   "tomorrow": {
     "tasks": [
-      "Create a small Streamlit interface for predictions and model metrics",
-      "Add an app smoke test or documented public-path check",
-      "Update requirements and README with web-app instructions"
+      "Select Project 2 in a new domain and define its intermediate data-science question",
+      "Choose a public, license-clear dataset and establish a reproducible baseline",
+      "Create the new project's README, environment, and first-day test plan"
     ]
   },
-  "history": []
+  "history": [
+    {
+      "project": "Diabetes Progression Regression Lab",
+      "result": "Completed five-day cycle with Ridge regression, cross-validation, out-of-fold error analysis, and Streamlit dashboard",
+      "commit_pending": true
+    }
+  ]
 }
